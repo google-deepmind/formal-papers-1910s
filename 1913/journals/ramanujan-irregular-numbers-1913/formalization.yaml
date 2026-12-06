@@ -1,0 +1,86 @@
+version: "v0.4"
+project:
+  name: "ramanujan-irregular-numbers-1913"
+  description: "Lean 4 (v4.36.0) formalization of Irregular numbers"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Irregular numbers"
+    authors:
+      - "Srinivasa Ramanujan"
+    id: "ramanujan-irregular-numbers-1913"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1913
+    url: "https://doi.org/10.18311/jims/1913/17739"
+    source_category: "journals"
+    doi: "10.18311/jims/1913/17739"
+    venue: "Journal of the Indian Mathematical Society, vol. 5 (1913), p. 105-106"
+    note: "Public domain in the United States: first published 1913, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq1_euler_product_inv_sub"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq2_euler_product_inv_add"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq3_euler_product_zeta_inv"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq4_euler_product_one_add"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq5_example_one_add_sq"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq6_example_one_add_pow_four"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.sec4_sum_odd_primeCount"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq7_example_odd_primeCount_sq"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq8_example_odd_primeCount_pow_four"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq9_euler_product_squarefree_add"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq10_euler_product_squarefree_sub"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq11_sum_squarefree"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq12_sum_squarefree_odd_primeCount"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq13_example_squarefree_odd_sq"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq14_example_squarefree_odd_pow_four"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_irregular_numbers_1913.eq15_sum_not_squarefree"
+      file: "Papers/ramanujan_irregular_numbers_1913/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"

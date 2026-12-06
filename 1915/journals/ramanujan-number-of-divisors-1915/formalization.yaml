@@ -1,0 +1,58 @@
+version: "v0.4"
+project:
+  name: "ramanujan-number-of-divisors-1915"
+  description: "Lean 4 (v4.36.0) formalization of On the number of divisors of a number"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "On the number of divisors of a number"
+    authors:
+      - "Srinivasa Ramanujan"
+    id: "ramanujan-number-of-divisors-1915"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1915
+    url: "https://ramanujan.sirinudi.org/Volumes/published/ram08.html"
+    source_category: "journals"
+    venue: "Journal of the Indian Mathematical Society, vol. 7 (1915), p. 131-133"
+    note: "URL is the Ramanujan papers archive transcription (no publisher DOI found). Public domain in the United States: first published 1915, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.card_divisors_lt_two_mul_sqrt"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.card_divisors_lt_known_primes"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.card_divisors_lt_known_num_primes"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.card_divisors_div_rpow_le_pow_primeCount"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.card_divisors_lt_two_rpow_mul_log_pow"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.log_card_divisors_asymptotic_bound"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.ramanujan_number_of_divisors_1915.log_card_divisors_eventually_lt"
+      file: "Papers/ramanujan_number_of_divisors_1915/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
