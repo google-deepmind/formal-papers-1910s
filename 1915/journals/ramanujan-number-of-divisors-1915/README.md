@@ -1,5 +1,7 @@
 # On the number of divisors of a number
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of Srinivasa Ramanujan, *"On the number of divisors of a number"*, *Journal of the Indian Mathematical Society*, vol. 7 (1915), pp. 131–133 (Public Domain).
 
 ## Source & Attribution
