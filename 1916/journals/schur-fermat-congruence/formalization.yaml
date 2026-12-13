@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "schur-fermat-congruence"
+  description: "Schur's sum-free rows, bounds for their maximum length and the Fermat congruence."
+  authors:
+    - "Yuanhongde Wang"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Über die Kongruenz xᵐ + yᵐ ≡ zᵐ (mod. p)."
+    authors:
+      - "Issai Schur"
+    id: "schur-fermat-congruence"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1916
+    url: "https://resolver.sub.uni-goettingen.de/purl?PPN37721857X_0025"
+    source_category: "journals"
+    venue: "Jahresbericht der Deutschen Mathematiker-Vereinigung 25, 114–117"
+    note: "Original German article, conventionally cited as 1916; the bound volume title page is dated 1917. Both predate 1931. Public domain in the United States; no scan is redistributed."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/google-deepmind/formal-papers-2025/tree/c35046c6f54f42487dcdc813a46d326f771723eb/arxiv/2512.04916"
+    relationship: "independent"
+
+automation:
+  methods:
+    - method: "autonomous"
+
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.schur_fermat_congruence.schur_difference"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.fermat_congruence_of_partition"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.fermat_congruence_int"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.exists_sumFree_iff"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.schurPartitionNumber_bounds"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.SumFree.tripleRows"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.dickson_comparison"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.schur_fermat_congruence.schurPartitionNumber_eq_iff"
+      file: "Papers/schur_fermat_congruence/Main.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
