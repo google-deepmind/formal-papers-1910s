@@ -1,0 +1,45 @@
+version: "v0.4"
+
+project:
+  name: "sheffer-five-postulates"
+  description: "Five independent guarded postulates, the Boolean representation and the formation rules for rejection."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "A set of five independent postulates for Boolean algebras, with application to logical constants"
+    authors: ["Henry Maurice Sheffer"]
+    id: "doi:10.1090/S0002-9947-1913-1500960-1"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1913
+    doi: "10.1090/S0002-9947-1913-1500960-1"
+    url: "https://doi.org/10.1090/S0002-9947-1913-1500960-1"
+    source_category: "journals"
+    venue: "Transactions of the American Mathematical Society 14(4), 481–488"
+    note: "Published October 1913. JSTOR's journal record describes this article as public-domain material."
+    language: "en"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/teorth/equational_theories/pull/708"
+    relationship: "independent"
+    note: "Earlier formal proof about the total three-equation fragment, not a dependency or source of Lean code."
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Max)"]
+
+status:
+  scope: "Sections 1–2: all five original countermodels, A–G, Ia–V, equivalence to Huntington's first set, and both logical reductions with their duals."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
