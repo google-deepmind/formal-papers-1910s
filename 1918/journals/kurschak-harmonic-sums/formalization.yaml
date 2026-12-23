@@ -1,0 +1,37 @@
+version: "v0.4"
+
+project:
+  name: "Papers.kurschak_harmonic_sums"
+  description: "Unique dyadic maximum in an integer interval and nonintegrality of consecutive harmonic sums."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "A harmonikus sorról"
+    authors: ["József Kürschák"]
+    id: "https://real-j.mtak.hu/7278/1/MTA_MatematikaiEsPhysikaiLapok_27.pdf#page=304"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1918
+    url: "https://real-j.mtak.hu/7278/"
+    source_category: "journals"
+    language: "hu"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/Mathlib/NumberTheory/Harmonic/Int.lean"
+    relationship: "other"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Ultra)"]
+
+status:
+  scope: "Both sections, including the unique peak, exact reduced denominator, and nonintegrality for positive n and k."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
